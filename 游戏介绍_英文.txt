@@ -1,0 +1,56 @@
+==================================================
+ZOMBIE BUSTER — Game Info (English)
+==================================================
+
+【1. Overview】
+ZOMBIE BUSTER is a 2D side-scrolling cartoon action-shooter. You play a
+survivor commander holding the line against endless waves of zombies across
+four ruined settings (night city, dead forest, sewer, abandoned factory) and
+finally face a giant mutant zombie BOSS.
+
+Art uses flat cel-shaded cartoon rendering (bold outlines, solid fills,
+dramatic lighting). Every character, monster, scene and effect is an original
+AI-painted sprite — no geometric shapes are used. Backgrounds have real depth
+and atmosphere; all UI and animations are fully designed.
+
+【2. How to Play】
+- Move: Desktop A/D or ←/→; Mobile left on-screen D-pad. The hero turns to
+  face the movement direction and can shoot enemies behind you.
+- Fire: Desktop Space / F / Left Mouse; Mobile right fire button. Auto-aims the
+  nearest zombie or BOSS — no manual aiming needed.
+- Reload: R. Firing on an empty magazine auto-reloads. If reserve ammo runs out
+  a slow trickle refills it, so you can never get permanently stuck.
+- Pickups: Zombies may drop ammo crates / med-kits. Drops fly to you across the
+  whole screen and are auto-collected (ammo +50 reserve, med-kit +35 HP).
+- Stages: 4 stages, each with its own mechanics. Every stage opens with a
+  briefing card (stage name + new threat / hazard) and ends with a clear card
+  showing your kills and score — no abrupt level switching.
+  · Stage 1 Ruined City: slow walkers only, learn your weapon and footing.
+  · Stage 2 Haunted Forest: heavy fog crushes long-range visibility, runner
+    packs charge in, and ranged acid spitters appear for the first time.
+  · Stage 3 Sewers: acid sludge pools boil up periodically and burn you if you
+    stand in them; zombies burst from pipes on BOTH sides; brutes join in.
+  · Stage 4 Abandoned Factory: steam vents telegraph then erupt, elite zombies
+    with a red aura appear, and the final warlord fights in 3 escalating phases
+    (faster skills, more summons).
+- Hazard feedback: acid, steam and boss hits flash the screen edge red and shake
+  the camera, and every hazard glows or vents steam before it hurts you.
+- Combo: Consecutive kills in a short window build a combo multiplier for higher
+  scores.
+- Tutorial: First launch shows step-by-step onboarding (gesture / key-highlight
+  demos), live breathing-ring hints and looping action demos; replayable from
+  Settings → How to Play.
+
+【3. SEO Keywords】
+zombie buster, destroy zombies, zombie shooter, side scrolling shooter, cartoon
+shooter game, html5 game, browser game, free online game, zombie survival,
+shoot zombies, web shooting game, action game, undead apocalypse, mobile game,
+single player web game
+
+【4. Categories】
+- Genre: Shooter / Action
+- Sub-genre: Side-scrolling · Survival Defense
+- Platform: Browser (Desktop + Mobile touch)
+- Art style: Cartoon / Comic
+- Theme: Zombie Apocalypse
+- Audience: All ages (cartoon depiction, no gore)

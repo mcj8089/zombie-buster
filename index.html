@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>ZOMBIE BUSTER - 毁灭僵尸</title>
+
+  <!-- Open Graph / Twitter Card：保证社媒分享显示封面与简介 -->
+  <meta property="og:title" content="ZOMBIE BUSTER - 毁灭僵尸" />
+  <meta property="og:description" content="Crush the undead horde in this action-packed zombie shooter. Survive 4 stages and defeat the Mutant Warlord!" />
+  <meta property="og:image" content="assets/images/share_card_bg.png" />
+  <meta property="og:url" content="https://pipygames.com" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ZOMBIE BUSTER - 毁灭僵尸" />
+  <meta name="twitter:description" content="Crush the undead horde in this action-packed zombie shooter!" />
+  <meta name="twitter:image" content="assets/images/share_card_bg.png" />
+
+  <link rel="icon" href="assets/images/gameicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- ES Module + importmap 规范 -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./lib/three.module.js"
+    }
+  }
+  </script>
+  <!-- 资源基路径：开发版用 assets，dist 版由构建脚本改为 ../assets -->
+  <script>window.ASSET_BASE = 'assets';</script>
+</head>
+<body>
+  <canvas id="game"></canvas>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
